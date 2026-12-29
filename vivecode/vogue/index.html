@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vogue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <!-- 좌측 3D 플립 사이드바 네비게이션 -->
+    <nav class="sidebar" aria-label="주 메뉴">
+      <h1 class="nav-logo">
+        <a href="#homme">
+          <img src="img/logo.png" alt="Vogue">
+        </a>
+      </h1>
+      <ul class="nav-list">
+        <li class="nav-item active" data-target="homme">
+          <a href="#homme">Homme</a>
+        </li>
+        <li class="nav-item" data-target="girl">
+          <a href="#girl">Girl</a>
+        </li>
+        <li class="nav-item" data-target="kids">
+          <a href="#kids">Kids</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- 우측 3D 플립 메인 컨텐츠 영역 -->
+    <main class="content-wrap">
+      <button type="button" class="menu-btn" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Vogue Homme (12개 박스) -->
+      <section id="homme" class="grid-section active" aria-label="Vogue Homme">
+        <article class="box box-title">
+          <h2>Vogue Homme</h2>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/m1.jpg" alt="Homme 1"></figure>
+        </article>
+        <article class="box box-social" aria-label="소셜 링크">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Email">Mail</a>
+        </article>
+        <article class="box box-text">
+          <p>Travis Crown</p>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/m2.jpg" alt="Homme 2"></figure>
+        </article>
+        <article class="box box-img box-span-row">
+          <figure>
+            <video src="img/vid_m.mp4" autoplay loop muted playsinline></video>
+          </figure>
+        </article>
+        <article class="box box-img box-span-row">
+          <figure><img src="img/m3.jpg" alt="Homme 3"></figure>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/m4.jpg" alt="Homme 4"></figure>
+        </article>
+        <article class="box box-text box-dark">
+          <p>Dior</p>
+        </article>
+        <article class="box box-text">
+          <p>Best Qualified Goods</p>
+        </article>
+        <article class="box box-img box-span-col">
+          <figure><img src="img/m5.jpg" alt="Homme 5"></figure>
+        </article>
+        <article class="box box-text box-charcoal">
+          <p>Sports</p>
+        </article>
+      </section>
+
+      <!-- Vogue Girl (11개 박스) -->
+      <section id="girl" class="grid-section" aria-label="Vogue Girl">
+        <article class="box box-text">
+          <p>tremendous</p>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/w1.jpg" alt="Girl 1"></figure>
+        </article>
+        <article class="box box-title box-span-col">
+          <h2>Vogue Girl</h2>
+        </article>
+        <article class="box box-img box-span-row">
+          <figure><img src="img/w2.jpg" alt="Girl 2"></figure>
+        </article>
+        <article class="box box-img box-span-both">
+          <figure><img src="img/w3.jpg" alt="Girl 3"></figure>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/w4.jpg" alt="Girl 4"></figure>
+        </article>
+        <article class="box box-text">
+          <p>Accessories</p>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/w5.jpg" alt="Girl 5"></figure>
+        </article>
+        <article class="box box-text">
+          <p>Jewelry</p>
+        </article>
+        <article class="box box-img">
+          <figure>
+            <video src="img/vid_w.mp4" autoplay loop muted playsinline></video>
+          </figure>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/w6.jpg" alt="Girl 6"></figure>
+        </article>
+      </section>
+
+      <!-- Vogue Kids (7개 박스) -->
+      <section id="kids" class="grid-section" aria-label="Vogue Kids">
+        <article class="box box-img box-span-hero">
+          <figure><img src="img/k1.jpg" alt="Kids 1"></figure>
+        </article>
+        <article class="box box-text">
+          <p>Play &amp; Dolls</p>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/k2.jpg" alt="Kids 2"></figure>
+        </article>
+        <article class="box box-title box-span-col">
+          <h2>Vogue Kids</h2>
+        </article>
+        <article class="box box-img box-span-row">
+          <figure><img src="img/k3.jpg" alt="Kids 3"></figure>
+        </article>
+        <article class="box box-text">
+          <p>Clothes</p>
+        </article>
+        <article class="box box-img">
+          <figure><img src="img/k4.jpg" alt="Kids 4"></figure>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

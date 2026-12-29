@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+/* 데스크탑 적응형 미디어 쿼리 (Wide / Standard / Laptop) */
+
+/* 와이드 데스크탑 (>= 1600px) */
+@media screen and (min-width: 1600px) {
+  .box-title h2 {
+    font-size: 34px;
+  }
+
+  .box-text p {
+    font-size: 16px;
+  }
+
+  .nav-item a {
+    font-size: 17px;
+  }
+}
+
+/* 소형 데스크탑 / 노트북 (1024px ~ 1279px) */
+@media screen and (max-width: 1279px) {
+  nav.sidebar {
+    width: 130px;
+  }
+
+  .wrap.menu-open main.content-wrap {
+    transform: rotateY(-10deg) translateX(45px) scale(0.94);
+  }
+
+  .box-title h2 {
+    font-size: 22px;
+  }
+
+  .box-text p {
+    font-size: 12px;
+  }
+
+  .menu-btn {
+    top: 20px;
+    left: 20px;
+    width: 24px;
+    height: 18px;
+  }
+}
